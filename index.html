@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gamestival - Ultimate Tournament Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-gamepad"></i>
+                <span>Gamestival</span>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#tournaments" class="nav-link">Tournaments</a>
+                <a href="#matches" class="nav-link">Live Matches</a>
+                <a href="#leaderboards" class="nav-link">Leaderboards</a>
+                <a href="#games" class="nav-link">Games</a>
+                <a href="#clubs" class="nav-link">Clubs</a>
+                <a href="#prizes" class="nav-link">Prizes</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="parallax-bg"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-line">Ultimate Gaming</span>
+                    <span class="title-line">Tournament Platform</span>
+                </h1>
+                <p class="hero-subtitle">Join millions of gamers worldwide. Compete, win, and claim your place among legends.</p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="150000">0</span>
+                        <span class="stat-label">Active Players</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="2500">0</span>
+                        <span class="stat-label">Tournaments</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="5000000">0</span>
+                        <span class="stat-label">Prize Pool</span>
+                    </div>
+                </div>
+                <div class="hero-actions">
+                    <button class="btn btn-primary">Join Tournament</button>
+                    <button class="btn btn-secondary">Watch Live</button>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- Live Tournaments Section -->
+    <section id="tournaments" class="tournaments-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Active Tournaments</h2>
+                <p class="section-subtitle">Join the competition and fight for glory</p>
+            </div>
+            
+            <div class="tournaments-grid">
+                <div class="tournament-card featured">
+                    <div class="tournament-header">
+                        <div class="tournament-game">
+                            <img src="https://via.placeholder.com/60x60" alt="Game">
+                            <span>VALORANT Champions</span>
+                        </div>
+                        <div class="tournament-status live">
+                            <i class="fas fa-circle"></i>
+                            LIVE
+                        </div>
+                    </div>
+                    <div class="tournament-info">
+                        <h3>World Championship 2024</h3>
+                        <div class="tournament-prize">
+                            <i class="fas fa-trophy"></i>
+                            <span>$500,000</span>
+                        </div>
+                        <div class="tournament-details">
+                            <div class="detail">
+                                <i class="fas fa-users"></i>
+                                <span>128 Teams</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-clock"></i>
+                                <span>Ends in 2d 14h</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tournament-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 75%;"></div>
+                        </div>
+                        <span>Quarter Finals</span>
+                    </div>
+                    <button class="btn btn-primary">Watch Now</button>
+                </div>
+
+                <div class="tournament-card">
+                    <div class="tournament-header">
+                        <div class="tournament-game">
+                            <img src="https://via.placeholder.com/60x60" alt="Game">
+                            <span>League of Legends</span>
+                        </div>
+                        <div class="tournament-status upcoming">
+                            <i class="fas fa-clock"></i>
+                            UPCOMING
+                        </div>
+                    </div>
+                    <div class="tournament-info">
+                        <h3>Spring Split Finals</h3>
+                        <div class="tournament-prize">
+                            <i class="fas fa-trophy"></i>
+                            <span>$250,000</span>
+                        </div>
+                        <div class="tournament-details">
+                            <div class="detail">
+                                <i class="fas fa-users"></i>
+                                <span>64 Teams</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-clock"></i>
+                                <span>Starts in 5d</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tournament-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0%;"></div>
+                        </div>
+                        <span>Registration Open</span>
+                    </div>
+                    <button class="btn btn-secondary">Register</button>
+                </div>
+
+                <div class="tournament-card">
+                    <div class="tournament-header">
+                        <div class="tournament-game">
+                            <img src="https://via.placeholder.com/60x60" alt="Game">
+                            <span>CS2</span>
+                        </div>
+                        <div class="tournament-status live">
+                            <i class="fas fa-circle"></i>
+                            LIVE
+                        </div>
+                    </div>
+                    <div class="tournament-info">
+                        <h3>Major Championship</h3>
+                        <div class="tournament-prize">
+                            <i class="fas fa-trophy"></i>
+                            <span>$1,000,000</span>
+                        </div>
+                        <div class="tournament-details">
+                            <div class="detail">
+                                <i class="fas fa-users"></i>
+                                <span>32 Teams</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-clock"></i>
+                                <span>Finals Today</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tournament-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 95%;"></div>
+                        </div>
+                        <span>Grand Finals</span>
+                    </div>
+                    <button class="btn btn-primary">Watch Finals</button>
+                </div>
+            </div>
+
+            <div class="view-all">
+                <button class="btn btn-outline">View All Tournaments</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Matches Section -->
+    <section id="matches" class="matches-section">
+        <div class="parallax-bg-2"></div>
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Live Matches</h2>
+                <p class="section-subtitle">Watch the action unfold in real-time</p>
+            </div>
+
+            <div class="matches-grid">
+                <div class="match-card">
+                    <div class="match-header">
+                        <div class="match-game">VALORANT</div>
+                        <div class="match-status live">
+                            <i class="fas fa-circle"></i>
+                            LIVE
+                        </div>
+                    </div>
+                    <div class="match-teams">
+                        <div class="team">
+                            <img src="https://via.placeholder.com/50x50" alt="Team">
+                            <span>Team Liquid</span>
+                        </div>
+                        <div class="match-score">
+                            <span class="score">2</span>
+                            <span class="vs">VS</span>
+                            <span class="score">1</span>
+                        </div>
+                        <div class="team">
+                            <img src="https://via.placeholder.com/50x50" alt="Team">
+                            <span>FNC</span>
+                        </div>
+                    </div>
+                    <div class="match-info">
+                        <div class="match-round">Round 24 - Map: Ascent</div>
+                        <div class="match-viewers">
+                            <i class="fas fa-eye"></i>
+                            <span>45,231 viewers</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary">Watch Live</button>
+                </div>
+
+                <div class="match-card">
+                    <div class="match-header">
+                        <div class="match-game">League of Legends</div>
+                        <div class="match-status live">
+                            <i class="fas fa-circle"></i>
+                            LIVE
+                        </div>
+                    </div>
+                    <div class="match-teams">
+                        <div class="team">
+                            <img src="https://via.placeholder.com/50x50" alt="Team">
+                            <span>T1</span>
+                        </div>
+                        <div class="match-score">
+                            <span class="score">1</span>
+                            <span class="vs">VS</span>
+                            <span class="score">0</span>
+                        </div>
+                        <div class="team">
+                            <img src="https://via.placeholder.com/50x50" alt="Team">
+                            <span>G2</span>
+                        </div>
+                    </div>
+                    <div class="match-info">
+                        <div class="match-round">Game 2 - 25:43</div>
+                        <div class="match-viewers">
+                            <i class="fas fa-eye"></i>
+                            <span>89,432 viewers</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary">Watch Live</button>
+                </div>
+
+                <div class="match-card">
+                    <div class="match-header">
+                        <div class="match-game">CS2</div>
+                        <div class="match-status upcoming">
+                            <i class="fas fa-clock"></i>
+                            UPCOMING
+                        </div>
+                    </div>
+                    <div class="match-teams">
+                        <div class="team">
+                            <img src="https://via.placeholder.com/50x50" alt="Team">
+                            <span>NAVI</span>
+                        </div>
+                        <div class="match-score">
+                            <span class="score">-</span>
+                            <span class="vs">VS</span>
+                            <span class="score">-</span>
+                        </div>
+                        <div class="team">
+                            <img src="https://via.placeholder.com/50x50" alt="Team">
+                            <span>FaZe</span>
+                        </div>
+                    </div>
+                    <div class="match-info">
+                        <div class="match-round">Grand Final</div>
+                        <div class="match-viewers">
+                            <i class="fas fa-clock"></i>
+                            <span>Starts in 2h 30m</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-secondary">Set Reminder</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leaderboards Section -->
+    <section id="leaderboards" class="leaderboards-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Global Leaderboards</h2>
+                <p class="section-subtitle">Top players competing for the crown</p>
+            </div>
+
+            <div class="leaderboards-container">
+                <div class="leaderboard-tabs">
+                    <button class="tab-btn active" data-tab="overall">Overall</button>
+                    <button class="tab-btn" data-tab="valorant">VALORANT</button>
+                    <button class="tab-btn" data-tab="lol">League of Legends</button>
+                    <button class="tab-btn" data-tab="cs2">CS2</button>
+                </div>
+
+                <div class="leaderboard-content">
+                    <div class="leaderboard-table" id="overall">
+                        <div class="table-header">
+                            <div class="rank-col">Rank</div>
+                            <div class="player-col">Player</div>
+                            <div class="points-col">Points</div>
+                            <div class="wins-col">Wins</div>
+                            <div class="earnings-col">Earnings</div>
+                        </div>
+                        
+                        <div class="table-row champion">
+                            <div class="rank">
+                                <i class="fas fa-crown"></i>
+                                <span>1</span>
+                            </div>
+                            <div class="player">
+                                <img src="https://via.placeholder.com/40x40" alt="Player">
+                                <div class="player-info">
+                                    <span class="name">ProGamer_X</span>
+                                    <span class="country">🇺🇸 USA</span>
+                                </div>
+                            </div>
+                            <div class="points">2,847</div>
+                            <div class="wins">127</div>
+                            <div class="earnings">$45,230</div>
+                        </div>
+
+                        <div class="table-row">
+                            <div class="rank">
+                                <span>2</span>
+                            </div>
+                            <div class="player">
+                                <img src="https://via.placeholder.com/40x40" alt="Player">
+                                <div class="player-info">
+                                    <span class="name">SkillMaster</span>
+                                    <span class="country">🇰🇷 KOR</span>
+                                </div>
+                            </div>
+                            <div class="points">2,756</div>
+                            <div class="wins">115</div>
+                            <div class="earnings">$38,950</div>
+                        </div>
+
+                        <div class="table-row">
+                            <div class="rank">
+                                <span>3</span>
+                            </div>
+                            <div class="player">
+                                <img src="https://via.placeholder.com/40x40" alt="Player">
+                                <div class="player-info">
+                                    <span class="name">EliteShooter</span>
+                                    <span class="country">🇸🇪 SWE</span>
+                                </div>
+                            </div>
+                            <div class="points">2,689</div>
+                            <div class="wins">98</div>
+                            <div class="earnings">$32,100</div>
+                        </div>
+
+                        <div class="table-row">
+                            <div class="rank">
+                                <span>4</span>
+                            </div>
+                            <div class="player">
+                                <img src="https://via.placeholder.com/40x40" alt="Player">
+                                <div class="player-info">
+                                    <span class="name">CyberNinja</span>
+                                    <span class="country">🇯🇵 JPN</span>
+                                </div>
+                            </div>
+                            <div class="points">2,534</div>
+                            <div class="wins">89</div>
+                            <div class="earnings">$28,750</div>
+                        </div>
+
+                        <div class="table-row">
+                            <div class="rank">
+                                <span>5</span>
+                            </div>
+                            <div class="player">
+                                <img src="https://via.placeholder.com/40x40" alt="Player">
+                                <div class="player-info">
+                                    <span class="name">ThunderBolt</span>
+                                    <span class="country">🇩🇪 GER</span>
+                                </div>
+                            </div>
+                            <div class="points">2,467</div>
+                            <div class="wins">82</div>
+                            <div class="earnings">$24,890</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Games Section -->
+    <section id="games" class="games-section">
+        <div class="parallax-bg-3"></div>
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Supported Games</h2>
+                <p class="section-subtitle">Compete across multiple gaming titles</p>
+            </div>
+
+            <div class="games-grid">
+                <div class="game-card">
+                    <div class="game-image">
+                        <img src="https://via.placeholder.com/300x200" alt="VALORANT">
+                        <div class="game-overlay">
+                            <div class="game-stats">
+                                <div class="stat">
+                                    <span class="number">24</span>
+                                    <span class="label">Live Tournaments</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="number">15.2K</span>
+                                    <span class="label">Active Players</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>VALORANT</h3>
+                        <p>Tactical FPS with unique agent abilities</p>
+                        <div class="game-actions">
+                            <button class="btn btn-primary">Join Tournaments</button>
+                            <button class="btn btn-secondary">View Stats</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-card">
+                    <div class="game-image">
+                        <img src="https://via.placeholder.com/300x200" alt="League of Legends">
+                        <div class="game-overlay">
+                            <div class="game-stats">
+                                <div class="stat">
+                                    <span class="number">18</span>
+                                    <span class="label">Live Tournaments</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="number">28.7K</span>
+                                    <span class="label">Active Players</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>League of Legends</h3>
+                        <p>Strategic MOBA with endless possibilities</p>
+                        <div class="game-actions">
+                            <button class="btn btn-primary">Join Tournaments</button>
+                            <button class="btn btn-secondary">View Stats</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-card">
+                    <div class="game-image">
+                        <img src="https://via.placeholder.com/300x200" alt="Counter-Strike 2">
+                        <div class="game-overlay">
+                            <div class="game-stats">
+                                <div class="stat">
+                                    <span class="number">12</span>
+                                    <span class="label">Live Tournaments</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="number">19.5K</span>
+                                    <span class="label">Active Players</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Counter-Strike 2</h3>
+                        <p>Classic tactical shooter with modern updates</p>
+                        <div class="game-actions">
+                            <button class="btn btn-primary">Join Tournaments</button>
+                            <button class="btn btn-secondary">View Stats</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-card">
+                    <div class="game-image">
+                        <img src="https://via.placeholder.com/300x200" alt="Apex Legends">
+                        <div class="game-overlay">
+                            <div class="game-stats">
+                                <div class="stat">
+                                    <span class="number">8</span>
+                                    <span class="label">Live Tournaments</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="number">11.3K</span>
+                                    <span class="label">Active Players</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Apex Legends</h3>
+                        <p>Battle royale with unique legends and abilities</p>
+                        <div class="game-actions">
+                            <button class="btn btn-primary">Join Tournaments</button>
+                            <button class="btn btn-secondary">View Stats</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clubs Section -->
+    <section id="clubs" class="clubs-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Gaming Clubs</h2>
+                <p class="section-subtitle">Join communities of like-minded gamers</p>
+            </div>
+
+            <div class="clubs-grid">
+                <div class="club-card featured">
+                    <div class="club-header">
+                        <img src="https://via.placeholder.com/80x80" alt="Club">
+                        <div class="club-info">
+                            <h3>Elite Esports</h3>
+                            <div class="club-level">
+                                <i class="fas fa-star"></i>
+                                <span>Level 25</span>
+                            </div>
+                        </div>
+                        <div class="club-members">
+                            <i class="fas fa-users"></i>
+                            <span>2,847</span>
+                        </div>
+                    </div>
+                    <div class="club-stats">
+                        <div class="stat">
+                            <span class="number">156</span>
+                            <span class="label">Tournament Wins</span>
+                        </div>
+                        <div class="stat">
+                            <span class="number">$125K</span>
+                            <span class="label">Total Earnings</span>
+                        </div>
+                        <div class="stat">
+                            <span class="number">94%</span>
+                            <span class="label">Win Rate</span>
+                        </div>
+                    </div>
+                    <div class="club-games">
+                        <span class="game-tag">VALORANT</span>
+                        <span class="game-tag">CS2</span>
+                        <span class="game-tag">LOL</span>
+                    </div>
+                    <button class="btn btn-primary">Join Club</button>
+                </div>
+
+                <div class="club-card">
+                    <div class="club-header">
+                        <img src="https://via.placeholder.com/80x80" alt="Club">
+                        <div class="club-info">
+                            <h3>Cyber Warriors</h3>
+                            <div class="club-level">
+                                <i class="fas fa-star"></i>
+                                <span>Level 22</span>
+                            </div>
+                        </div>
+                        <div class="club-members">
+                            <i class="fas fa-users"></i>
+                            <span>1,945</span>
+                        </div>
+                    </div>
+                    <div class="club-stats">
+                        <div class="stat">
+                            <span class="number">89</span>
+                            <span class="label">Tournament Wins</span>
+                        </div>
+                        <div class="stat">
+                            <span class="number">$87K</span>
+                            <span class="label">Total Earnings</span>
+                        </div>
+                        <div class="stat">
+                            <span class="number">87%</span>
+                            <span class="label">Win Rate</span>
+                        </div>
+                    </div>
+                    <div class="club-games">
+                        <span class="game-tag">APEX</span>
+                        <span class="game-tag">LOL</span>
+                    </div>
+                    <button class="btn btn-secondary">View Club</button>
+                </div>
+
+                <div class="club-card">
+                    <div class="club-header">
+                        <img src="https://via.placeholder.com/80x80" alt="Club">
+                        <div class="club-info">
+                            <h3>Phoenix Squad</h3>
+                            <div class="club-level">
+                                <i class="fas fa-star"></i>
+                                <span>Level 18</span>
+                            </div>
+                        </div>
+                        <div class="club-members">
+                            <i class="fas fa-users"></i>
+                            <span>756</span>
+                        </div>
+                    </div>
+                    <div class="club-stats">
+                        <div class="stat">
+                            <span class="number">45</span>
+                            <span class="label">Tournament Wins</span>
+                        </div>
+                        <div class="stat">
+                            <span class="number">$34K</span>
+                            <span class="label">Total Earnings</span>
+                        </div>
+                        <div class="stat">
+                            <span class="number">78%</span>
+                            <span class="label">Win Rate</span>
+                        </div>
+                    </div>
+                    <div class="club-games">
+                        <span class="game-tag">VALORANT</span>
+                        <span class="game-tag">CS2</span>
+                    </div>
+                    <button class="btn btn-secondary">View Club</button>
+                </div>
+            </div>
+
+            <div class="view-all">
+                <button class="btn btn-outline">Browse All Clubs</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prizes Section -->
+    <section id="prizes" class="prizes-section">
+        <div class="parallax-bg-4"></div>
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Prize Pools</h2>
+                <p class="section-subtitle">Massive rewards await the champions</p>
+            </div>
+
+            <div class="prizes-showcase">
+                <div class="total-prize">
+                    <div class="prize-amount">
+                        <span class="currency">$</span>
+                        <span class="amount" data-count="5000000">0</span>
+                        <span class="period">+</span>
+                    </div>
+                    <p>Total Prize Pool This Month</p>
+                </div>
+
+                <div class="prize-breakdown">
+                    <div class="prize-item">
+                        <div class="prize-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="prize-info">
+                            <h3>Weekly Tournaments</h3>
+                            <span class="prize-value">$50,000</span>
+                            <p>Distributed weekly across all games</p>
+                        </div>
+                    </div>
+
+                    <div class="prize-item">
+                        <div class="prize-icon">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <div class="prize-info">
+                            <h3>Monthly Championships</h3>
+                            <span class="prize-value">$250,000</span>
+                            <p>Grand championships with massive rewards</p>
+                        </div>
+                    </div>
+
+                    <div class="prize-item">
+                        <div class="prize-icon">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <div class="prize-info">
+                            <h3>Annual World Cup</h3>
+                            <span class="prize-value">$1,000,000</span>
+                            <p>The ultimate gaming championship</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="upcoming-prizes">
+                <h3>Upcoming Prize Events</h3>
+                <div class="events-timeline">
+                    <div class="event-item">
+                        <div class="event-date">
+                            <span class="day">25</span>
+                            <span class="month">NOV</span>
+                        </div>
+                        <div class="event-info">
+                            <h4>VALORANT Weekly Cup</h4>
+                            <span class="event-prize">$25,000 Prize Pool</span>
+                            <p>128 teams competing for the crown</p>
+                        </div>
+                    </div>
+
+                    <div class="event-item">
+                        <div class="event-date">
+                            <span class="day">02</span>
+                            <span class="month">DEC</span>
+                        </div>
+                        <div class="event-info">
+                            <h4>CS2 Major Championship</h4>
+                            <span class="event-prize">$500,000 Prize Pool</span>
+                            <p>The biggest CS2 tournament of the year</p>
+                        </div>
+                    </div>
+
+                    <div class="event-item">
+                        <div class="event-date">
+                            <span class="day">15</span>
+                            <span class="month">DEC</span>
+                        </div>
+                        <div class="event-info">
+                            <h4>League World Finals</h4>
+                            <span class="event-prize">$1,000,000 Prize Pool</span>
+                            <p>Global championship with legendary status</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Platform Stats -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-number" data-count="150000">0</div>
+                    <div class="stat-label">Registered Players</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <div class="stat-number" data-count="2500">0</div>
+                    <div class="stat-label">Active Tournaments</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="stat-number" data-count="50000">0</div>
+                    <div class="stat-label">Matches Played</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <div class="stat-number" data-count="5000000">0</div>
+                    <div class="stat-label">Total Prize Money</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Players Say</h2>
+                <p class="section-subtitle">Hear from our gaming community</p>
+            </div>
+
+            <div class="testimonials-slider">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Gamestival has transformed my gaming career. The tournaments are well-organized and the prize pools are incredible!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://via.placeholder.com/60x60" alt="Player">
+                        <div class="author-info">
+                            <h4>ProGamer_X</h4>
+                            <span>VALORANT Champion</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"The platform is amazing! Great community, fair competitions, and the best esports experience I've had."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://via.placeholder.com/60x60" alt="Player">
+                        <div class="author-info">
+                            <h4>SkillMaster</h4>
+                            <span>League of Legends Pro</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"From casual games to professional tournaments, Gamestival provides everything a gamer needs to succeed."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://via.placeholder.com/60x60" alt="Player">
+                        <div class="author-info">
+                            <h4>EliteShooter</h4>
+                            <span>CS2 Professional</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-gamepad"></i>
+                        <span>Gamestival</span>
+                    </div>
+                    <p>The ultimate platform for competitive gaming. Join millions of players worldwide and compete for glory.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-twitch"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Platform</h3>
+                    <ul>
+                        <li><a href="#">Tournaments</a></li>
+                        <li><a href="#">Live Matches</a></li>
+                        <li><a href="#">Leaderboards</a></li>
+                        <li><a href="#">Gaming Clubs</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Games</h3>
+                    <ul>
+                        <li><a href="#">VALORANT</a></li>
+                        <li><a href="#">League of Legends</a></li>
+                        <li><a href="#">Counter-Strike 2</a></li>
+                        <li><a href="#">Apex Legends</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Gamestival. All rights reserved. Built for champions, by champions.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

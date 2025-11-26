@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<indexing>
+ <object index="10" name="Table1" object_type="table"/>
+ <paragraph index="12" node_type="writer" parent_index="10">Role</paragraph>
+ <paragraph index="15" node_type="writer" parent_index="10">Hex Code</paragraph>
+ <paragraph index="18" node_type="writer" parent_index="10">Description</paragraph>
+ <paragraph index="21" node_type="writer" parent_index="10">Brand Primary (Pink)</paragraph>
+ <paragraph index="24" node_type="writer" parent_index="10">#F93B78</paragraph>
+ <paragraph index="27" node_type="writer" parent_index="10">Vibrant magenta for main branding, calls-to-action, or highlights—energetic and eye-catching.</paragraph>
+ <paragraph index="30" node_type="writer" parent_index="10">Brand Primary (Purple)</paragraph>
+ <paragraph index="33" node_type="writer" parent_index="10">#7F33AE</paragraph>
+ <paragraph index="36" node_type="writer" parent_index="10">Deep violet for secondary elements like navigation or accents—adds mystery and depth.</paragraph>
+ <paragraph index="39" node_type="writer" parent_index="10">Brand Primary (Blue)</paragraph>
+ <paragraph index="42" node_type="writer" parent_index="10">#1554E1</paragraph>
+ <paragraph index="45" node_type="writer" parent_index="10">Bold blue for tertiary features like buttons or borders—conveys trust and excitement.</paragraph>
+ <paragraph index="48" node_type="writer" parent_index="10">Accent (Green Complement)</paragraph>
+ <paragraph index="51" node_type="writer" parent_index="10">#66D82C</paragraph>
+ <paragraph index="54" node_type="writer" parent_index="10">Bright lime green for success indicators, progress bars, or alerts—provides strong contrast to the primaries.</paragraph>
+ <paragraph index="57" node_type="writer" parent_index="10">Accent (Yellow-Green)</paragraph>
+ <paragraph index="60" node_type="writer" parent_index="10">#BCD82C</paragraph>
+ <paragraph index="63" node_type="writer" parent_index="10">Chartreuse for hover effects or secondary accents—adds a fresh, dynamic vibe.</paragraph>
+ <paragraph index="66" node_type="writer" parent_index="10">Accent (Cyan-Green)</paragraph>
+ <paragraph index="69" node_type="writer" parent_index="10">#2CD848</paragraph>
+ <paragraph index="72" node_type="writer" parent_index="10">Vivid green for interactive elements like chat or leaderboards—boosts energy without overwhelming.</paragraph>
+ <paragraph index="75" node_type="writer" parent_index="10">Neutral (Dark Background)</paragraph>
+ <paragraph index="78" node_type="writer" parent_index="10">#242226</paragraph>
+ <paragraph index="81" node_type="writer" parent_index="10">Subtle dark gray with a purple tint for backgrounds—modern, reduces eye strain in long gaming sessions.</paragraph>
+ <paragraph index="84" node_type="writer" parent_index="10">Neutral (Light Text)</paragraph>
+ <paragraph index="87" node_type="writer" parent_index="10">#FFFFFF</paragraph>
+ <paragraph index="90" node_type="writer" parent_index="10">Pure white for text on dark backgrounds—ensures high readability and clean contrast.</paragraph>
+</indexing>
